@@ -1,0 +1,52 @@
+        body {
+            font-family: Vazirmatn, sans-serif;
+            background: #ebebeb;
+            color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .box {
+            background: #fff;
+            padding: 25px;
+            border-radius: 15px;
+            width: 300px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+        }
+        .input-box {
+            margin-top: 40px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 7px;
+            border: 1px solid #bbbbbb;
+            margin-bottom: 12px;
+            margin-top: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            border-radius: 7px;
+            background: #b11402;
+            border: none;
+            color: #fff;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        .msg {
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .toast {
+            position: absolute;
+            transform: translateY(-400%);
+            width: 200px;
+            height: 40px;
+            padding: 10px;
+            background: #ffffff;
+            color: rgb(175, 20, 0);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.19);
+        }
